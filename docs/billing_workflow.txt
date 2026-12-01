@@ -1,0 +1,68 @@
+
+REV CYCLE IQ - HEALTHCARE BILLING WORKFLOW
+
+DOCUMENT TYPE: Synthetic Educational Reference
+VERSION: 1.0
+
+1. CLAIM CREATION
+
+A claim is created using patient, facility, payer, service, and billing information.
+
+Important checks:
+- Patient information is complete.
+- Payer information is correct.
+- Required authorization is reviewed.
+- Eligibility is verified.
+- Supporting documentation is available.
+
+2. CLAIM SUBMISSION
+
+The completed claim is submitted to the applicable payer through an approved submission channel.
+
+The billing team should retain submission records and monitor claim acceptance or rejection.
+
+3. PAYMENT POSTING
+
+When payment information is received:
+- Identify the corresponding claim.
+- Review the payer's remittance information.
+- Record the payment amount.
+- Identify adjustments and patient responsibility.
+- Investigate any discrepancies.
+
+4. DENIAL MANAGEMENT
+
+When a claim is denied:
+- Identify the denial code and reason.
+- Review the original claim.
+- Identify the possible root cause.
+- Determine whether correction, reconsideration, or appeal is appropriate.
+- Track follow-up activity.
+
+5. ACCOUNTS RECEIVABLE FOLLOW-UP
+
+AR follow-up involves monitoring outstanding claims and taking appropriate action.
+
+Common activities:
+- Review pending claims.
+- Investigate unpaid balances.
+- Follow up with payers.
+- Monitor appeal status.
+- Track aging and outstanding balances.
+
+6. PERFORMANCE METRICS
+
+Common revenue cycle metrics include:
+
+- Total claims submitted.
+- Total billed amount.
+- Total payments posted.
+- Denial rate.
+- Outstanding accounts receivable.
+- Days in accounts receivable.
+- Appeal overturn rate.
+- Collection rate.
+
+IMPORTANT:
+This workflow is a synthetic educational example.
+Actual workflows and requirements vary by organization and payer.
